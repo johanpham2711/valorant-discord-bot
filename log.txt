@@ -1,0 +1,39 @@
+> valorant-discord-bot@1.0.0 test D:\Files\projects\valorant-discord-bot
+[8:43:49 PM] Starting compilation in watch mode...
+
+[8:43:55 PM] Found 0 errors. Watching for file changes.
+
+[Nest] 31784  - 09/03/2025, 8:43:58 PM     LOG [NestFactory] Starting Nest application...
+[Nest] 31784  - 09/03/2025, 8:43:58 PM     LOG [InstanceLoader] AppModule dependencies initialized +50ms
+[Nest] 31784  - 09/03/2025, 8:43:58 PM     LOG [InstanceLoader] MongooseModule dependencies initialized +1ms
+[Nest] 31784  - 09/03/2025, 8:43:58 PM     LOG [InstanceLoader] HttpModule dependencies initialized +1ms
+[Nest] 31784  - 09/03/2025, 8:43:58 PM   ERROR [ExceptionHandler] Nest can't resolve dependencies of the DiscordGateway (DiscordService, ?, UserService, StoreService). Please make sure that the argument ValorantService at index [1] is available in the DiscordModule context.
+
+Potential solutions:
+- Is DiscordModule a valid NestJS module?
+- If ValorantService is a provider, is it part of the current DiscordModule?
+- If ValorantService is exported from a separate @Module, is that module imported within DiscordModule?
+  @Module({
+    imports: [ /* the Module containing ValorantService */ ]
+  })
+
+Error: Nest can't resolve dependencies of the DiscordGateway (DiscordService, ?, UserService, StoreService). Please make sure that the argument ValorantService at index [1] is available in the DiscordModule context.
+
+Potential solutions:
+- Is DiscordModule a valid NestJS module?
+- If ValorantService is a provider, is it part of the current DiscordModule?
+- If ValorantService is exported from a separate @Module, is that module imported within DiscordModule?
+  @Module({
+    imports: [ /* the Module containing ValorantService */ ]
+  })
+
+    at Injector.lookupComponentInParentModules (D:\Files\projects\valorant-discord-bot\node_modules\.pnpm\@nestjs+core@10.4.20_@nestj_40f7378d67f29868e03daa1d57ad419f\node_modules\@nestjs\core\injector\injector.js:262:19)
+    at async Injector.resolveComponentInstance (D:\Files\projects\valorant-discord-bot\node_modules\.pnpm\@nestjs+core@10.4.20_@nestj_40f7378d67f29868e03daa1d57ad419f\node_modules\@nestjs\core\injector\injector.js:215:33)
+    at async resolveParam (D:\Files\projects\valorant-discord-bot\node_modules\.pnpm\@nestjs+core@10.4.20_@nestj_40f7378d67f29868e03daa1d57ad419f\node_modules\@nestjs\core\injector\injector.js:129:38)
+    at async Promise.all (index 1)
+    at async Injector.resolveConstructorParams (D:\Files\projects\valorant-discord-bot\node_modules\.pnpm\@nestjs+core@10.4.20_@nestj_40f7378d67f29868e03daa1d57ad419f\node_modules\@nestjs\core\injector\injector.js:144:27)
+    at async Injector.loadInstance (D:\Files\projects\valorant-discord-bot\node_modules\.pnpm\@nestjs+core@10.4.20_@nestj_40f7378d67f29868e03daa1d57ad419f\node_modules\@nestjs\core\injector\injector.js:70:13)
+    at async Injector.loadProvider (D:\Files\projects\valorant-discord-bot\node_modules\.pnpm\@nestjs+core@10.4.20_@nestj_40f7378d67f29868e03daa1d57ad419f\node_modules\@nestjs\core\injector\injector.js:98:9)
+    at async D:\Files\projects\valorant-discord-bot\node_modules\.pnpm\@nestjs+core@10.4.20_@nestj_40f7378d67f29868e03daa1d57ad419f\node_modules\@nestjs\core\injector\instance-loader.js:56:13
+    at async Promise.all (index 4)
+    at async InstanceLoader.createInstancesOfProviders (D:\Files\projects\valorant-discord-bot\node_modules\.pnpm\@nestjs+core@10.4.20_@nestj_40f7378d67f29868e03daa1d57ad419f\node_modules\@nestjs\core\injector\instance-loader.js:55:9)
